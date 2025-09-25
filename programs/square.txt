@@ -1,0 +1,16 @@
+program test_square;
+
+var
+  n, result: integer;
+  positive: boolean;
+
+function Square(x: integer): integer;
+begin
+  Square := x * x;
+end;
+
+begin
+  n := -3;
+  result := Square(n);
+  write(result);
+end.

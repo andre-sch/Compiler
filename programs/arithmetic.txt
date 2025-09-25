@@ -1,0 +1,18 @@
+program test_arithmetic;
+
+var
+  a, b, c: integer;
+  flag: boolean;
+
+begin
+  a := 10;
+  b := 5;
+  c := a + b * 2;
+
+  flag := (c > 15);
+
+  if flag then
+    write(1)
+  else
+    write(0);
+end.
